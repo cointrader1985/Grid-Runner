@@ -42,3 +42,17 @@ int main() {
         } else {
             std::cout << "Energy boost found!\n";
             energy++;
+        }
+
+        showPosition(x, y, energy);
+    }
+
+    std::cout << "\nGame Over\n";
+
+    if (x == 3 && y == 3)
+        std::cout << "You escaped the grid!\n";
+    else
+        std::cout << "You ran out of energy.\n";
+
+    return 0;
+}
